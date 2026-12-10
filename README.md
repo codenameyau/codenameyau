@@ -9,4 +9,3 @@ I do it all: backend, frontend, product, ui/ux design, building large scale syst
 
 In my freetime you can find me spinning a flowstar, playing mahjong, and organizing game nights. I also enjoy taking photos, biking, swimming, and drawing. Most of my nights I'm either spending time with friends, doom scrolling, or vibe coding. I automate everything about my life. I also design and make computer games and board games. In my free time, I am tinkering with ai models, computer networks, software-defined radio, linux severs, and raspberry pis.
 
-My HuggingFace Profile 🤗: https://huggingface.co/codenameyau
