@@ -1,7 +1,7 @@
 # About Me
 Nice to meet you! My name is Jorge. I'm from NYC. 
 
-I'm a software engineer. Title-wise, I'm a tech lead, staff engineer, and senior engineering manager.
+I'm a software engineer. Title-wise, I'm a tech lead, staff engineer, and senior engineering manager. I have 12+ years of professional software engineering experience across NYC based startups and currently work as a consultant and solo-dev entrepreneur.
 
 I have been using a computer for as long as I remember and have been making websites since middle school, and programming in javascript and python since high school. I graduated from the City College of New York at the Grove School of Engineering with a BS in Computer Science and double minor in Math and Psychology.
 
